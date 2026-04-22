@@ -1,0 +1,208 @@
+2025-10-28 15:49:43,099 - INFO - 正在连接到 127.0.0.1:8888...
+2025-10-28 15:49:45,158 - ERROR - 连接被拒绝: 127.0.0.1:8888 (请确认LabVIEW程序正在运行)
+2025-10-28 15:51:02,612 - INFO - 正在连接到 127.0.0.1:8888...
+2025-10-28 15:51:04,659 - ERROR - 连接被拒绝: 127.0.0.1:8888 (请确认LabVIEW程序正在运行)
+2025-10-28 15:51:27,409 - INFO - 正在连接到 127.0.0.1:8888...
+2025-10-28 15:51:27,410 - INFO - TCP连接成功
+2025-10-28 15:51:28,539 - INFO - 正在断开TCP连接...
+2025-10-28 15:51:28,539 - INFO - TCP连接已断开
+2025-10-28 17:20:38,444 - INFO - 正在连接到 127.0.0.1:8888...
+2025-10-28 17:20:38,444 - INFO - TCP连接成功
+2025-10-28 17:20:50,174 - INFO - 正在初始化FPGA扫描系统...
+2025-10-28 17:20:50,425 - INFO - 设置电子束参数...
+2025-10-28 17:20:50,577 - INFO - 设置电机参数...
+2025-10-28 17:20:50,782 - INFO - 设置相机参数...
+2025-10-28 17:20:51,073 - INFO - 打开光源...
+2025-10-28 17:20:51,292 - INFO - 系统初始化完成
+2025-10-28 17:20:51,294 - INFO - 启动扫描序列...
+2025-10-28 17:20:51,294 - INFO - 启动电子束脉冲...
+2025-10-28 17:20:51,516 - INFO - 启动电机旋转...
+2025-10-28 17:20:51,741 - INFO - 启动多角度采集...
+2025-10-28 17:20:51,763 - INFO - 扫描已启动
+2025-10-28 17:20:54,796 - INFO - 停止扫描序列...
+2025-10-28 17:20:54,798 - INFO - 关闭多角度采集...
+2025-10-28 17:20:55,029 - INFO - 关闭电机旋转...
+2025-10-28 17:20:55,256 - INFO - 关闭电子束脉冲...
+2025-10-28 17:20:55,486 - INFO - 发送停止命令...
+2025-10-28 17:20:55,509 - INFO - 扫描已停止
+2025-10-28 17:20:55,509 - INFO - 启动扫描序列...
+2025-10-28 17:20:55,509 - INFO - 启动电子束脉冲...
+2025-10-28 17:20:55,729 - INFO - 启动电机旋转...
+2025-10-28 17:20:55,940 - INFO - 启动多角度采集...
+2025-10-28 17:20:55,963 - INFO - 扫描已启动
+2025-10-28 17:20:56,965 - WARNING - 执行紧急停止...
+2025-10-28 17:20:57,361 - INFO - 复位平台角度...
+2025-10-28 17:20:57,880 - INFO - 正在断开TCP连接...
+2025-10-28 17:20:57,881 - INFO - TCP连接已断开
+2025-10-30 10:09:22,247 - INFO - 正在连接到 127.0.0.1:8888...
+2025-10-30 10:09:24,294 - ERROR - 连接被拒绝: 127.0.0.1:8888 (请确认LabVIEW程序正在运行)
+2025-11-03 09:29:49,072 - INFO - ʹ������: Microsoft YaHei
+2025-11-03 09:29:49,476 - INFO - 3D CT �ؽ�ϵͳ�����ɹ�
+2025-11-05 15:34:35,825 - INFO - 正在连接到 192.168.2.10:8888...
+2025-11-05 15:34:37,863 - ERROR - 连接被拒绝: 192.168.2.10:8888 (请确认LabVIEW程序正在运行)
+2025-11-05 15:36:20,613 - INFO - 正在连接到 192.168.2.10:9092...
+2025-11-05 15:36:22,679 - ERROR - 连接被拒绝: 192.168.2.10:9092 (请确认LabVIEW程序正在运行)
+2025-11-05 15:37:13,472 - INFO - 正在连接到 192.168.2.10:9092...
+2025-11-05 15:37:15,508 - ERROR - 连接被拒绝: 192.168.2.10:9092 (请确认LabVIEW程序正在运行)
+2025-11-05 15:38:54,623 - INFO - 正在连接到 192.168.2.10:9092...
+2025-11-05 15:38:54,639 - INFO - TCP连接成功
+2025-11-05 15:38:55,277 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:55,397 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:55,503 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:55,609 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:59,504 - INFO - 正在初始化FPGA扫描系统...
+2025-11-05 15:38:59,504 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:59,504 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:59,504 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:59,708 - INFO - 设置电子束参数...
+2025-11-05 15:38:59,708 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:59,768 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:59,821 - INFO - 设置电机参数...
+2025-11-05 15:38:59,821 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:59,879 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:59,937 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:38:59,991 - INFO - 设置相机参数...
+2025-11-05 15:38:59,991 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:00,045 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:00,096 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:00,153 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:00,206 - INFO - 打开光源...
+2025-11-05 15:39:00,207 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:00,414 - INFO - 系统初始化完成
+2025-11-05 15:39:00,415 - INFO - 启动扫描序列...
+2025-11-05 15:39:00,415 - INFO - 启动电子束脉冲...
+2025-11-05 15:39:00,415 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:00,417 - INFO - 启动扫描序列...
+2025-11-05 15:39:00,417 - INFO - 启动电子束脉冲...
+2025-11-05 15:39:00,417 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:01,432 - WARNING - 执行紧急停止...
+2025-11-05 15:39:01,432 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:01,539 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:01,644 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:01,748 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:01,752 - INFO - 复位平台角度...
+2025-11-05 15:39:01,752 - ERROR - 发送命令失败: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+Traceback (most recent call last):
+  File "d:\E\Tcp_test\fpga_tcp_controller.py", line 179, in send_command
+    self.socket.sendall(cmd_str.encode('utf-8'))
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+2025-11-05 15:39:01,754 - INFO - 正在断开TCP连接...
+2025-11-05 15:39:01,754 - INFO - TCP连接已断开
+2025-11-05 16:47:15,378 - INFO - 正在连接到 127.0.0.1:8888...
+2025-11-05 16:47:17,419 - ERROR - 连接被拒绝: 127.0.0.1:8888 (请确认LabVIEW程序正在运行)
+== 开始测试 ==
+
+============================================================
+  测试1: TCP连接
+============================================================
+尝试连接到 127.0.0.1:8888...
+✗ 连接失败: 连接被拒绝: 127.0.0.1:8888 (请确认LabVIEW程序正在运行)
+连接失败，停止进一步测试。
+
+测试摘要：总计 1，通过 0，失败 1
+== 开始测试 ==
+
+============================================================
+  测试1: TCP连接
+============================================================
+尝试连接到 127.0.0.1:8888...
+✗ 连接失败: 连接被拒绝: 127.0.0.1:8888 (请确认LabVIEW程序正在运行)
+连接失败，停止进一步测试。
+
+测试摘要：总计 1，通过 0，失败 1
+
+测试摘要：总计 1，通过 0，失败 1
+2025-11-05 17:39:51,371 - INFO - 正在连接到 192.168.2.10:8888...
+2025-11-05 17:39:53,416 - ERROR - 连接被拒绝: 192.168.2.10:8888 (请确认LabVIEW程序正在运行)
